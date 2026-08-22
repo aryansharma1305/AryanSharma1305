@@ -106,15 +106,15 @@ I am a final-year **Integrated M.Tech student in Computer Science and Engineerin
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aryansharma1305&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aryansharma1305&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aryansharma1305&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="Aryan Sharma's GitHub statistics" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryansharma1305&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryansharma1305&theme=github" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryansharma1305&theme=github" alt="Aryan Sharma's GitHub statistics" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aryansharma1305&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aryansharma1305&layout=compact&hide_border=true&theme=default&langs_count=8" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryansharma1305&layout=compact&hide_border=true&theme=default&langs_count=8" alt="Languages used across Aryan Sharma's public repositories" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryansharma1305&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryansharma1305&theme=github" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryansharma1305&theme=github" alt="Languages used across Aryan Sharma's public repositories" />
 </picture>
 
 <picture>
